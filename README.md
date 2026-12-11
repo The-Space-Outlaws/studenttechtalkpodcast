@@ -10,8 +10,9 @@ Powered By:
 [Disclaimer](#Disclaimer) | [History](#History)
 </div>
 
-![pony](assets/img/IMG_2057.webp)
 # Disclaimer 
 This podcast isn’t serious at all XD
+
+![pony](assets/img/IMG_2057.webp)
 # History 
 I(entrapta) got this idea from the K-12 Talk Podcast(shoutout to them ofc) and I wondered *what if students made their own version*… That is how **K-12 Tech Students Talk** was born!
