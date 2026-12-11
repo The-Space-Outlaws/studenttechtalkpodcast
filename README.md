@@ -4,7 +4,7 @@
 
 # K-12 Tech Students Talk!
 Powered By:
-
+<a href = "https://join.sonnet.nya.je">
 <img src="assets/img/IMG_1461.jpeg" width="250px;" alt="Powered By SONNET"></a>
 
 [Disclaimer](#Disclaimer) | [History](#History)
