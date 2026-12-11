@@ -6,7 +6,7 @@
 Powered By:
 
 <img src="assets/img/IMG_1461.jpeg" width="250px;" alt="Powered By SONNET"></a>
-### [Disclamer](#disclamer) | [History](#history)
+### [Disclamer](#Disclamer) | [History](#history)
 </div>
 
 ![pony](assets/img/IMG_2057.webp)
