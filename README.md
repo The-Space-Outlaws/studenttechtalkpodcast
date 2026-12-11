@@ -7,7 +7,7 @@ Powered By:
 
 <img src="assets/img/IMG_1461.jpeg" width="250px;" alt="Powered By SONNET"></a>
 
-[Disclamer](#Disclamer) | [History](#History)
+[Disclaimer](#Disclaimer) | [History](#History)
 </div>
 
 ![pony](assets/img/IMG_2057.webp)
