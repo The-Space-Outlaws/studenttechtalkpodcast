@@ -10,5 +10,5 @@ Powered By:
 </div>
 
 ![pony](assets/img/IMG_2057.webp)
-### Disclaimer 
+# Disclaimer 
 This podcast isn’t serious at all XD
