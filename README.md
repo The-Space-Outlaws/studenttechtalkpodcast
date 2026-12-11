@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="" alt="Our logo" width="140">
+<img src="assets/img/IMG_1614.jpeg" alt="Our logo" width="240">
 
 # K-12 Tech Students Talk!
 <img src="" width="88" height="31" alt="Powered By SONNET"></a>
