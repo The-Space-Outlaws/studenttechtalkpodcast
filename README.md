@@ -6,9 +6,12 @@
 Powered By:
 
 <img src="assets/img/IMG_1461.jpeg" width="250px;" alt="Powered By SONNET"></a>
-[Disclamer](#Disclamer) | [History](#history)
+
+[Disclamer](#Disclamer) | [History](#History)
 </div>
 
 ![pony](assets/img/IMG_2057.webp)
 # Disclaimer 
 This podcast isn’t serious at all XD
+# History 
+I(entrapta) got this idea from the K-12 Talk Podcast(shoutout to them ofc) and I wondered *what if students made their own version*… That is how **K-12 Tech Students Talk** was born!
