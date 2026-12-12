@@ -7,7 +7,7 @@ Powered By:
 <a href = "https://join.opsonnet.nya.je/">
 <img src="assets/img/IMG_1461.jpeg" width="250px;" alt="Powered By SONNET"></a>
 
-[Disclaimer](#Disclaimer) | [History](#History)
+[Disclaimer](#Disclaimer) | [History](#History) | [Credits](#Credits)
 </div>
 
 # Disclaimer 
@@ -17,4 +17,13 @@ This podcast isn’t serious at all XD
 # History 
 I(entrapta) got this idea from the K-12 Talk Podcast(shoutout to them ofc) and I wondered *what if students made their own version*… That is how **K-12 Tech Students Talk** was born!
 
-<img src="assets/img/IMG_2060.gif" width="250px;" alt="Gir">
+## Credits
+Thank you to the following:
+
+- Entraptadoeztechnology
+- The Space Outlaws
+- Others who support this podcast!
+
+<img src="assets/img/IMG_2060.gif" width="250px;" alt="Girrr">
+
+</div>
