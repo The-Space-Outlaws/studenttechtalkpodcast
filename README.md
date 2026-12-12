@@ -18,7 +18,7 @@ This podcast isn’t serious at all XD
 
 ![pony](assets/img/IMG_2057.webp)
 # History 
-Entrapta got this idea from the [*K-12 Talk Podcast*](https://k12techtalkpodcast.com)(shoutout to them ofc!) and I wondered *what if students made their own version*… That is how [**K-12 Tech Students Talk**](https://techtalk.entraptadoeztech.nya.je) was born!
+Entrapta got this idea from the [*K-12 Talk Podcast*](https://k12techtalkpodcast.com)(shoutout to them ofc!) and she wondered *what if students made their own version*… That is how [**K-12 Tech Students Talk**](https://techtalk.entraptadoeztech.nya.je) was born!
 
 ## Credits
 Thank you to the following:
